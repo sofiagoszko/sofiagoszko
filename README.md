@@ -2,12 +2,12 @@
 
 <p align="center">
   <b>Desarrolladora Full Stack & Blockchain · Full Stack & Blockchain Developer</b><br/>
-  La Plata, Argentina 🇦🇷
+  Argentina 🇦🇷
 </p>
 
 ---
 
-## AR Español
+## ES
 
 ### Sobre mí
 
@@ -21,7 +21,7 @@ Desarrollo software combinando dos perfiles: **Ingeniería en Sistemas** (UTN FR
 
 ---
 
-## EN English
+## EN
 
 ### About me
 
