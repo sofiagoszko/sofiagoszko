@@ -11,10 +11,10 @@
 
 ### Sobre mí
 
-Desarrollo software combinando dos perfiles: **Ingeniería en Sistemas** (UTN FRLP, en curso) y **Licenciatura en Administración** (UNLP). Eso me permite traducir requisitos de negocio en soluciones técnicas y comunicarme con equipos técnicos y no técnicos.
+Desarrollo software combinando dos perfiles: **Ingeniería en Sistemas** (en curso) y **Licenciatura en Administración**. Eso me permite traducir requisitos de negocio en soluciones técnicas y comunicarme con equipos técnicos y no técnicos.
 
-- 🔗 Actualmente soy **Desarrolladora Blockchain** en la Dirección Provincial de Innovación Digital (Prov. de Buenos Aires): nodos y smart contracts sobre **Hyperledger Besu** para certificación y trazabilidad de documentos oficiales.
-- 🛡️ Formo parte del laboratorio de blockchain de la UTN - FRLP
+- 🔗 Actualmente soy **Desarrolladora Blockchain**: nodos y smart contracts sobre **Hyperledger Besu** para certificación y trazabilidad de documentos oficiales.
+- 🛡️ Formo parte del laboratorio de blockchain
 - 👥 Trabajo en equipo con **Agile/Scrum** (dailys, sprints, división de roles).
 - 📚 Profundizando en: Solidity, Docker, cloud y arquitecturas escalables.
 
@@ -25,10 +25,10 @@ Desarrollo software combinando dos perfiles: **Ingeniería en Sistemas** (UTN FR
 
 ### About me
 
-I build software by combining two backgrounds: **Systems Engineering** (UTN FRLP, in progress) and a **Bachelor's in Business Administration** (UNLP). This lets me turn business requirements into technical solutions and communicate across technical and non-technical teams.
+I build software by combining two backgrounds: **Systems Engineering** (in progress) and a **Bachelor's in Business Administration**. This lets me turn business requirements into technical solutions and communicate across technical and non-technical teams.
 
-- 🔗 I'm currently a **Blockchain Developer** at the Provincial Directorate of Digital Innovation (Buenos Aires Province): nodes and smart contracts on **Hyperledger Besu** for the certification and traceability of official documents.
-- 🛡️ I'm part of the blockchain lab at UTN FRLP.
+- 🔗 I'm currently a **Blockchain Developer**: nodes and smart contracts on **Hyperledger Besu** for the certification and traceability of official documents.
+- 🛡️ I'm part of the blockchain lab.
 - 👥 I work in teams using **Agile/Scrum** (dailies, sprints, role splitting).
 - 📚 Currently deepening: Solidity, Docker, cloud and scalable architectures.
 
