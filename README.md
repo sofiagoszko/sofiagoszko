@@ -1,76 +1,72 @@
-<h1 align="center">Hi 👋, I'm Sofía </h1>
+<h1 align="center">Sofía Lara Goszko</h1>
 
 <p align="center">
-  <b>Desarrolladora Full Stack & Blockchain · Full Stack & Blockchain Developer</b><br/>
-  Argentina 🇦🇷
+  <b>Desarrolladora Full Stack (Java/Spring, React, Node.js) · Blockchain (Hyperledger Besu, Solidity)</b><br/>
+  Buenos Aires, Argentina 🇦🇷 · Remoto o híbrido
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sofia-lara-goszko/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:sofiagoszko@gmail.com"><img src="https://img.shields.io/badge/Email-sofiagoszko%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-## ES
+## Sobre mí
 
-### Sobre mí
+Desarrollo aplicaciones completas con **Java/Spring Boot**, **React/TypeScript** y **Node.js**, con tests, Docker y CI/CD.
 
-Desarrollo software combinando dos perfiles: **Ingeniería en Sistemas** (en curso) y **Licenciatura en Administración**. Eso me permite traducir requisitos de negocio en soluciones técnicas y comunicarme con equipos técnicos y no técnicos.
+- 🔗 **Desarrolladora Blockchain**: smart contracts y plugins en Java para una red permisionada montada sobre **Hyperledger Besu**, con IPFS y NFTs para certificar documentos.
+- 🧪 **Investigadora en Blockchain**: nodo de la Blockchain Federal Argentina y certificados académicos on-chain con Solidity.
+- 🎓 5° año de **Ingeniería en Sistemas** y **Licenciada en Administración**.
+- 🏛️ Gran trayectoria en compras y contrataciones del sector público: entiendo procesos regulados, requisitos de negocio y cómo hablar con áreas no técnicas.
 
-- 🔗 Actualmente soy **Desarrolladora Blockchain**: nodos y smart contracts sobre **Hyperledger Besu** para certificación y trazabilidad de documentos oficiales.
-- 🛡️ Formo parte del laboratorio de blockchain
-- 👥 Trabajo en equipo con **Agile/Scrum** (dailys, sprints, división de roles).
-- 📚 Profundizando en: Solidity, Docker, cloud y arquitecturas escalables.
+## Stack
 
+**Backend:** 
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white"/>
+
+**Frontend:** 
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white"/>
+
+**Bases de datos:** 
+<img src="https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL_(Supabase)-3FCF8E?style=flat&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat&logo=firebase&logoColor=black"/>
+
+**Testing y DevOps:** 
+<img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white"/>
+
+**Blockchain:** 
+<img src="https://img.shields.io/badge/Hyperledger_Besu-2F3134?style=flat&logo=hyperledger&logoColor=white"/>
+<img src="https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white"/>
+<img src="https://img.shields.io/badge/IPFS-65C2CB?style=flat&logo=ipfs&logoColor=white"/>
 
 ---
 
-## EN
+<details>
+<summary><b>🇬🇧 English</b></summary>
+<br/>
 
-### About me
+**Full Stack Developer (Java/Spring, React, Node.js) · Blockchain (Hyperledger Besu, Solidity).** Based in Buenos Aires, Argentina. Open to remote or hybrid roles.
 
-I build software by combining two backgrounds: **Systems Engineering** (in progress) and a **Bachelor's in Business Administration**. This lets me turn business requirements into technical solutions and communicate across technical and non-technical teams.
+- 🔗 **Blockchain Developer**: smart contracts and Java plugins for a permissioned Hyperledger Besu network, with IPFS and NFTs to certify official documents.
+- 🧪 **Blockchain Researcher**: Argentine Federal Blockchain (BFA) node and on-chain academic certificates in Solidity.
+- 🎓 5th-year **Information Systems Engineering** student and **BA in Business Administration**.
+- 🏛️ Extensive professional experience in public-sector procurement: regulated processes, business requirements and working with non-technical teams.
 
-- 🔗 I'm currently a **Blockchain Developer**: nodes and smart contracts on **Hyperledger Besu** for the certification and traceability of official documents.
-- 🛡️ I'm part of the blockchain lab.
-- 👥 I work in teams using **Agile/Scrum** (dailies, sprints, role splitting).
-- 📚 Currently deepening: Solidity, Docker, cloud and scalable architectures.
+Featured projects are listed in the table above: Streamly, SGRI, NoteApp, the products REST API and the law & accounting firm site.
 
----
+</details>
 
-## 🛠️ Stack / Tecnologías
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Hyperledger_Besu-2F3134?style=for-the-badge&logo=hyperledger&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-</p>
-
-## 📫 Contacto / Contact
-
-Abierta a nuevas oportunidades como Full Stack / Backend / Blockchain Developer.
-Open to new opportunities as a Full Stack / Backend / Blockchain Developer.
-
-- 💼 LinkedIn: [Sofía Lara Goszko](https://www.linkedin.com/in/sofia-lara-goszko/)
-- ✉️ Email: sofiagoszko@gmail.com
